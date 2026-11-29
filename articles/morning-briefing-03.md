@@ -3,7 +3,7 @@ title: "毎朝のブリーフィングが、生活のリズムになった話"
 emoji: "🌅"
 type: "idea" # tech: 技術記事 / idea: アイデア
 topics: ["AI", "Muse", "AIエージェント"]
-published: false
+published: true
 ---
 
 # 🌅 毎朝のブリーフィングが、生活のリズムになった話
