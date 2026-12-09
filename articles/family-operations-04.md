@@ -3,7 +3,7 @@ title: "家庭の衝突を、仕組みで減らせるか ― 離婚後も同居�
 emoji: "🧯"
 type: "idea" # tech: 技術記事 / idea: アイデア
 topics: ["AI", "Muse", "AIエージェント"]
-published: false
+published: true
 ---
 
 # 🧯 家庭の衝突を、仕組みで防ぐ ― 離婚後も同居する我が家の「家庭運用」の話
