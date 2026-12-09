@@ -6,7 +6,7 @@ topics: ["AI", "Muse", "AIエージェント"]
 published: true
 ---
 
-# 🧯 家庭の衝突を、仕組みで防ぐ ― 離婚後も同居する我が家の「家庭運用」の話
+# 🧯 家庭の衝突を、仕組みで減らせるか ― 離婚後も同居する我が家の「家庭運用」試行記
 
 [前回](https://zenn.dev/u2tko/articles/morning-briefing-03)は、毎朝のブリーフィングの話を書きました。
 
